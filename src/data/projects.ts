@@ -99,6 +99,27 @@ export const projects: PortfolioProject[] = [
     ],
   },
   {
+    name: "Vachak",
+    slug: "vachak",
+    category: "Freelance · Text-to-Speech",
+    desc: "A text-to-speech reader that reads PDF and text files aloud in natural Hindi, Sanskrit, and English voices. Click any line to start listening from it. Neural Piper voices run fully in the browser as an installable, offline-capable PWA, with lazy page loading for 2,000+ page PDFs and legacy-font Devanagari repaired to proper Unicode.",
+    stack: ["JavaScript", "PDF.js", "Piper TTS", "ONNX Runtime Web", "PWA"],
+    githubUrl: "https://github.com/Jiten28/Vachak",
+    demoUrl: "https://vachak.vercel.app",
+    palette: ["#d6c6ac", "#2a2c30"],
+    group: "Utilities",
+  },
+  {
+    name: "NexusUp",
+    slug: "nexusup",
+    category: "Freelance · News Platform",
+    desc: "A news website with a React/Vite frontend, a Django REST backend, and a MariaDB database run in Docker. Headlines from approved RSS/NewsAPI sources flow into an editor review-and-publish workflow, with self-hosted LibreTranslate translation into 15 languages, 8 light/dark themes, and handy built-in tools like a calculator, BMI index, and unit converter.",
+    stack: ["Django", "React", "Vite", "MariaDB", "Docker"],
+    githubUrl: "https://github.com/Jiten28/Nexusup-Website",
+    palette: ["#aa9371", "#494d54"],
+    group: "Full-Stack / Web",
+  },
+  {
     name: "Wonderful Crown",
     slug: "wonderful-crown",
     galleryImages: [
