@@ -109,7 +109,7 @@ export const projects: PortfolioProject[] = [
     desc: "An offline-first reading-aloud PWA built for Bharat's languages. It reads the Bhagavad Gita, stories, prayers, and your own PDFs aloud in Hindi, Sanskrit, English, and Bengali, with neural Piper voices running fully in the browser. Includes typo-tolerant search, tap-a-line-to-start playback, learn-by-repeating mode, and shareable verse cards. No accounts, no analytics, and nothing leaves the device. Self-hostable with Docker, with a strict Content-Security-Policy and checksum-verified voice downloads.",
     stack: ["JavaScript", "Python", "Piper TTS", "ONNX Runtime Web", "PWA", "Docker"],
     githubUrl: "https://github.com/Jiten28/Vachak-Voice",
-    demoUrl: "https://vachak.vercel.app",
+    demoUrl: "https://vachak-voice.netlify.app/",
     palette: ["#2a2c30", "#d6c6ac"],
     achievement: "Finalist · Build for Bharat hackathon",
     contribution: "Built solo.",
