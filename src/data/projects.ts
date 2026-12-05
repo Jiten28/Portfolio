@@ -345,7 +345,7 @@ export const projects: PortfolioProject[] = [
     githubUrl: "https://github.com/Jiten28/ToDo-List",
     demoUrl: "https://to-do-list-six-ecru-67.vercel.app",
     palette: ["#494d54", "#aa9371"],
-    group: "Full-Stack / Web",
+    group: "Utilities",
   },
   {
     name: "Daily Reflection Tree",
