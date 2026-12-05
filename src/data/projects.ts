@@ -101,7 +101,10 @@ export const projects: PortfolioProject[] = [
   {
     name: "Vachak-Voice",
     slug: "vachak-voice",
-    galleryImages: ["/work/vachak-2.webp"],
+    galleryImages: [
+      "/projects/vachak-voice.webp",
+      "/work/vachak-voice-2.webp",
+    ],
     category: "Hackathon · Build for Bharat",
     desc: "An offline-first reading-aloud PWA built for Bharat's languages. It reads the Bhagavad Gita, stories, prayers, and your own PDFs aloud in Hindi, Sanskrit, English, and Bengali, with neural Piper voices running fully in the browser. Includes typo-tolerant search, tap-a-line-to-start playback, learn-by-repeating mode, and shareable verse cards. No accounts, no analytics, and nothing leaves the device. Self-hostable with Docker, with a strict Content-Security-Policy and checksum-verified voice downloads.",
     stack: ["JavaScript", "Python", "Piper TTS", "ONNX Runtime Web", "PWA", "Docker"],
